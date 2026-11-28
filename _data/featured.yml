@@ -3,7 +3,7 @@
 #
 # image: a file under /images/. url: the page the box links to.
 
-- active: true
+- active: false
   url: /posters/sfn2026/
   image: posters/sfn2026-acsbg1-thumb.jpg
   en:
